@@ -1,0 +1,33 @@
+@companyemployees = http://localhost:5000
+@companyId = 94833f42-1b89-49a5-bf9b-be9b25802e8c
+
+POST {{companyemployees}}/api/companies
+Content-Type: application/json
+
+{
+    "name": "Tech Innovators",
+    "address": "123 Innovation Drive",
+    "country": "USA"
+}
+
+###
+
+GET {{companyemployees}}/api/companies
+###
+
+GET {{companyemployees}}/api/companies/{{companyId}}
+###
+
+PUT {{companyemployees}}/api/companies/{{companyId}}
+Content-Type: application/json
+
+{
+    "name": "Tech Innovators Ltd.",
+    "address": "123 Innovation Drive, Suite 100",
+    "country": "USA"
+}
+###
+
+DELETE {{companyemployees}}/api/companies/{{companyId}}
+###
+
